@@ -25,6 +25,8 @@ If you use a path in the first parameter, it must use / and not contain spaces e
 
 > xsltproc.exe -o "c:/temp2/mybom.csv" "C:\Program Files\KiCad\bin\scripting\plugins\bom_cvs.xsl" "c:/git_bobc/webradio/hardware/test_main/test main.xml"
 
+Additionally, you **must** specify a filename for the output parameter, a directory is not enough
+
 The following do **not** work
 
 > xsltproc.exe -o "c:\temp2\mybom.csv" "C:\Program Files\KiCad\bin\scripting\plugins\bom_cvs.xsl" "c:/git_bobc/webradio/hardware/test_main/test main.xml"
@@ -32,8 +34,6 @@ The following do **not** work
 > xsltproc.exe -o "c:\temp2\my bom.csv" "C:\Program Files\KiCad\bin\scripting\plugins\bom_cvs.xsl" "c:/git_bobc/webradio/hardware/test_main/test main.xml"
 
 > xsltproc.exe -o "c:/temp2/my bom.csv" "C:\Program Files\KiCad\bin\scripting\plugins\bom_cvs.xsl" "c:/git_bobc/webradio/hardware/test_main/test main.xml"
-
-Additionally, you must specify a filename for the output parameter, a directory is not enough
 
 * Tested on Windows 7
 
@@ -43,4 +43,4 @@ Another option is to install a different XML processor, e.g. Saxon https://forum
 
 Or use a Python tool to generate the BOM https://forum.kicad.info/t/kibom-python-bom-generation-tool/30381
 
-Or generate bom from pcbnew Fabrication Outputs->BOM File
+Or generate a BOM from pcbnew Fabrication Outputs->BOM File
