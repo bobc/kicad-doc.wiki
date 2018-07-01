@@ -18,7 +18,7 @@ Assumptions:
 
 2. Delete all KiCad related env vars from system and user environment (Windows Control Panel, see [1])
 
-3. Install KiCad v5 to C:\Program Files\Kicad5. Install with default settings. It is strongly recommended to NOT install compoenent "Environment variables"
+3. Install KiCad v5 to C:\Program Files\Kicad5. Install with default settings. It is strongly recommended to NOT install component "Environment variables"
 
 4. Create a shortcut for v5. The default shortcut will use the v4 config, so create a shortcut with
 
