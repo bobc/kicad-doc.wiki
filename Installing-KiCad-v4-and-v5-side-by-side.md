@@ -6,7 +6,7 @@ Installing KiCad v4 and v5 side by side
 
 The following procedure allows you to run v5 along side v4 if you already have it installed.
 
-Ref[1] Refer to https://docs.google.com/document/d/1Rq8i2Ay7qpGpffaj-AQmE-Xp88ikHhgyt0Ygpi8717o/edit# for more details.
+Ref[1] Refer to https://docs.google.com/document/d/1Rq8i2Ay7qpGpffaj-AQmE-Xp88ikHhgyt0Ygpi8717o/edit# for more details on environment variables and creating shortcuts.
 
 Assumptions:
 
